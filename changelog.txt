@@ -1,6 +1,19 @@
 # Change Log
 All notable changes to this project will be documented in this file.
 
+## [1.1.1] - 2026-11-27
+### Fixed
+- "Programas emitidos" funciona con el addon de YouTube 8.x (y sigue funcionando con versiones anteriores).
+
+## [1.1.0] - 2026-11-27
+### Changed
+- Nuevo branding: RTS Televisión Santafesina (nombre, descripción e ícono).
+- La transmisión en vivo ahora se obtiene del player de RTS Medios (Restream / HLS).
+- Reproducción del vivo mediante InputStream Adaptive.
+- Compatibilidad con Kodi 19+ (Python 3).
+### Removed
+- Dependencia de plugin.video.livestream.
+
 ## [1.0.0] - 2020-04-23
 ### Added
 - Permite ver la transmisión de 5RTV en vivo.
