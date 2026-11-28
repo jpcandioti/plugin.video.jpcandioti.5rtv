@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <addon id="plugin.video.jpcandioti.5rtv"
-version="1.1.2"
+version="1.2.0"
 name="RTS Televisión Santafesina"
 provider-name="@JPCandioti">
 <requires>
@@ -25,14 +25,16 @@ Permite ver la transmisión en vivo y los programas emitidos en su canal de YouT
   <license>Apache-2.0</license>
   <website>https://rtsmedios.com.ar/</website>
   <source>https://github.com/jpcandioti/plugin.video.jpcandioti.5rtv</source>
-  <news>v1.1.2
-- Code moved to resources/lib, translations (en_GB, es_AR, es_ES)
-- InputStream Adaptive handled through InputStream Helper
-- English description, disclaimer and full license text
-v1.1.1
+  <news>v1.2.0
+- New RTS Televisión Santafesina branding (name, description and icon)
+- New live stream (Restream/HLS) played through InputStream Adaptive via InputStream Helper
 - Past programmes work with YouTube add-on 8.x
+- Removed dependency on plugin.video.livestream
+- English description, disclaimer, es_ES translation and full license text
 v1.1.0
-- New RTS branding, new live stream (Restream/HLS), Kodi 19+ (Python 3)</news>
+- Fixes for Kodi 19 Matrix
+v1.0.0
+- Initial release: live stream and past programmes</news>
   <assets>
     <icon>icon.png</icon>
     <fanart>fanart.jpg</fanart>

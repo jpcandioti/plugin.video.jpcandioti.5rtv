@@ -1,28 +1,23 @@
 # Change Log
 All notable changes to this project will be documented in this file.
 
-## [1.1.2] - 2026-11-28
-### Changed
-- El código se movió a resources/lib; main.py queda como punto de entrada mínimo.
-- InputStream Adaptive se gestiona con InputStream Helper (ofrece instalarlo/habilitarlo).
-- Textos traducibles (en_GB, es_AR, es_ES).
-- Nombre del addon sin la palabra "Addon"; licencia en formato SPDX y texto completo.
-- Uso de InfoTagVideo en Kodi 20+.
-### Added
-- Descripción en inglés, disclaimer, sitio web y novedades (news) en addon.xml.
-
-## [1.1.1] - 2026-11-27
-### Fixed
-- "Programas emitidos" funciona con el addon de YouTube 8.x (y sigue funcionando con versiones anteriores).
-
-## [1.1.0] - 2026-11-27
+## [1.2.0] - 2026-11-28
 ### Changed
 - Nuevo branding: RTS Televisión Santafesina (nombre, descripción e ícono).
-- La transmisión en vivo ahora se obtiene del player de RTS Medios (Restream / HLS).
-- Reproducción del vivo mediante InputStream Adaptive.
-- Compatibilidad con Kodi 19+ (Python 3).
+- La transmisión en vivo ahora se obtiene del player de RTS Medios (Restream / HLS) y se reproduce mediante InputStream Adaptive, gestionado con InputStream Helper.
+- "Programas emitidos" funciona con el addon de YouTube 8.x (y sigue funcionando con versiones anteriores).
+- El código se movió a resources/lib; main.py queda como punto de entrada mínimo.
+- Uso de InfoTagVideo en Kodi 20+.
+- Licencia en formato SPDX (Apache-2.0) con su texto completo.
+### Added
+- Descripción en inglés, disclaimer, sitio web y novedades (news) en addon.xml.
+- Traducción es_ES.
 ### Removed
 - Dependencia de plugin.video.livestream.
+
+## [1.1.0] - 2021-06-23
+### Fixed
+- Correcciones necesarias para la versión Matrix.
 
 ## [1.0.0] - 2020-04-23
 ### Added
