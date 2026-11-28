@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <addon id="plugin.video.jpcandioti.5rtv"
-version="1.1.1"
-name="RTS Televisión Santafesina Addon"
+version="1.1.2"
+name="RTS Televisión Santafesina"
 provider-name="@JPCandioti">
 <requires>
   <import addon="xbmc.python" version="3.0.0"/>
+  <import addon="script.module.inputstreamhelper" version="0.5.10"/>
   <import addon="plugin.video.youtube" version="6.8.0"/>
 </requires>
 <extension point="xbmc.python.pluginsource" library="main.py">
@@ -13,14 +14,28 @@ provider-name="@JPCandioti">
 <extension point="xbmc.addon.metadata">
   <summary lang="en_GB">RTS is the Public Channel of the Province of Santa Fe, Argentina.</summary>
   <summary lang="es_AR">RTS es el Canal Público de la Provincia de Santa Fe, Argentina.</summary>
+  <description lang="en_GB">RTS, formerly known as Santa Fe Canal and before that as 5RTV, is an Argentine free-to-air television channel operated by the Government of Santa Fe through the public company Radio y Televisión Santafesina Sociedad del Estado.
+Watch the live broadcast and browse the programmes already aired on its YouTube channel.</description>
   <description lang="es_AR">RTS, anteriormente conocido como Santa Fe Canal, y antes como 5RTV, es un canal de televisión abierta argentino operado por el Gobierno de Santa Fe a través de la empresa pública Radio y Televisión Santafesina Sociedad del Estado.
-  </description>
+Permite ver la transmisión en vivo y los programas emitidos en su canal de YouTube.</description>
+  <disclaimer lang="en_GB">This is an unofficial add-on and is not affiliated with or endorsed by RTS - Radio y Televisión Santafesina S.E. All content, names and logos belong to their respective owners.</disclaimer>
+  <disclaimer lang="es_AR">Este es un add-on no oficial, sin relación ni aval de RTS - Radio y Televisión Santafesina S.E. Todo el contenido, nombres y logos pertenecen a sus respectivos dueños.</disclaimer>
+  <language>es</language>
+  <platform>all</platform>
+  <license>Apache-2.0</license>
+  <website>https://rtsmedios.com.ar/</website>
+  <source>https://github.com/jpcandioti/plugin.video.jpcandioti.5rtv</source>
+  <news>v1.1.2
+- Code moved to resources/lib, translations (en_GB, es_AR, es_ES)
+- InputStream Adaptive handled through InputStream Helper
+- English description, disclaimer and full license text
+v1.1.1
+- Past programmes work with YouTube add-on 8.x
+v1.1.0
+- New RTS branding, new live stream (Restream/HLS), Kodi 19+ (Python 3)</news>
   <assets>
     <icon>icon.png</icon>
     <fanart>fanart.jpg</fanart>
   </assets>
-  <platform>all</platform>
-  <license>Apache License Version 2.0</license>
-  <source>https://github.com/jpcandioti/plugin.video.jpcandioti.5rtv</source>
 </extension>
 </addon>

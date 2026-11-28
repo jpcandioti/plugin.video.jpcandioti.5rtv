@@ -1,6 +1,16 @@
 # Change Log
 All notable changes to this project will be documented in this file.
 
+## [1.1.2] - 2026-11-28
+### Changed
+- El código se movió a resources/lib; main.py queda como punto de entrada mínimo.
+- InputStream Adaptive se gestiona con InputStream Helper (ofrece instalarlo/habilitarlo).
+- Textos traducibles (en_GB, es_AR, es_ES).
+- Nombre del addon sin la palabra "Addon"; licencia en formato SPDX y texto completo.
+- Uso de InfoTagVideo en Kodi 20+.
+### Added
+- Descripción en inglés, disclaimer, sitio web y novedades (news) en addon.xml.
+
 ## [1.1.1] - 2026-11-27
 ### Fixed
 - "Programas emitidos" funciona con el addon de YouTube 8.x (y sigue funcionando con versiones anteriores).
